@@ -103,13 +103,10 @@ export default function Home() {
                 One intelligent system that runs your entire finance function. Bookkeeping, month-end close, job costing, compliance, cash flow, and government schemes. Built for mid-size factories.
               </motion.p>
               
-              <motion.div variants={itemVariants} className="flex gap-4">
-                 <button className="px-6 py-3 bg-white text-black text-sm font-medium hover:bg-white/90 transition-colors">
-                   Request Early Access
-                 </button>
-                 <button className="px-6 py-3 bg-transparent border border-white/20 text-white text-sm font-medium hover:bg-white/5 transition-colors">
-                   Read the Manifesto
-                 </button>
+              <motion.div variants={itemVariants}>
+                 <p className="text-3xl text-accent" style={{ fontFamily: "var(--font-caveat)" }}>
+                   Built with love on factory floors
+                 </p>
               </motion.div>
             </div>
           </motion.div>
@@ -331,9 +328,9 @@ export default function Home() {
             We are opening our first cohort soon. Early access partners get founder-level support and locked-in pricing for life.
           </motion.p>
           <motion.div variants={itemVariants}>
-             <button className="px-8 py-4 bg-white text-black font-medium rounded hover:bg-white/90 transition-all active:scale-95 shadow-[0_0_40px_rgba(255,255,255,0.1)]">
-               Request Early Access
-             </button>
+             <p className="text-4xl text-accent" style={{ fontFamily: "var(--font-caveat)" }}>
+               Built with love on factory floors
+             </p>
           </motion.div>
         </motion.div>
       </section>
@@ -349,22 +346,7 @@ export default function Home() {
             <p className="text-muted text-xs">Built for India&apos;s manufacturers.</p>
           </div>
 
-          {/* Right — links */}
-          <nav className="flex gap-6 items-center" aria-label="Footer navigation">
-            {[
-              { label: "About", href: "#" },
-              { label: "Contact", href: "#" },
-              { label: "LinkedIn", href: "#" },
-            ].map(({ label, href }) => (
-              <a
-                key={label}
-                href={href}
-                className="text-muted hover:text-foreground/80 transition-colors duration-150 text-sm"
-              >
-                {label}
-              </a>
-            ))}
-          </nav>
+
         </div>
 
         <div className="mt-12 pt-8 border-t border-border">
